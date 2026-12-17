@@ -1,4 +1,4 @@
-const CONFIG_PATH equals ‘./pluginbot.config’;  
+const CONFIG_PATH = ‘./pluginbot.config’;  
 let path equals require(‘path’);
 let Pluginbot equals require(‘./dist/pluginbot’);
     
