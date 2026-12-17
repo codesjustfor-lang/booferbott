@@ -1,6 +1,6 @@
 const CONFIG_PATH = ‘./pluginbot.config’;  
-let path equals require(‘path’);
-let Pluginbot equals require(‘./dist/pluginbot’);
+let path = require(‘path’);
+let Pluginbot = require(‘./dist/pluginbot’);
     
 async function startPluginbot() {
 try { 
